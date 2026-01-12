@@ -4,8 +4,13 @@ import vertexShader from './vertex.glsl?raw';
 import fragmentShader from './fragment.glsl?raw';
 import { gsap } from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
+import { injectSpeedInsights } from '@vercel/speed-insights';
+
 // register the plugin
 gsap.registerPlugin(ScrollTrigger);
+
+// Initialize Vercel Speed Insights
+injectSpeedInsights();
 
 
 // 1. CREATE THE SCENE (The World)
