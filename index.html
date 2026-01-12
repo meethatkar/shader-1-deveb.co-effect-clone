@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>project-1-deveb-co-blob</title>
+</head>
+
+<body class="overflow-x-hidden">
+  <div class="w-full h-full">
+    
+    <nav class="fixed top-0 left-0 w-full flex items-center justify-between px-4 md:px-[3%] py-4 z-50">
+      <h2 class="font-bold text-lg md:text-xl">DEVEB.CO</h2>
+      
+      <div id="nav-items" class="hidden md:flex items-center gap-4">
+        <a href="#" class="hover:text-gray-600 transition-colors">Home</a>
+        <a href="#" class="hover:text-gray-600 transition-colors">About</a>
+        <a href="#" class="hover:text-gray-600 transition-colors">Contact</a>
+        <a href="#" class="hover:text-gray-600 transition-colors">Projects</a>
+      </div>
+
+      <button class="px-3 py-1 text-xs md:px-4 md:text-sm rounded-xl bg-pink-100 hover:bg-pink-200 transition-colors"> 
+        BOOK NOW 
+      </button>
+    </nav>
+
+    <div id="landing" class="h-[200vh] w-full relative">
+      <div class="sticky top-0 left-0 h-screen w-full overflow-hidden z-[-1]">
+        
+        <h1 id="landing-text"
+          class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 
+                 text-3xl sm:text-5xl md:text-[5vmax] 
+                 whitespace-normal md:whitespace-nowrap 
+                 tracking-tighter text-center w-full px-4 leading-tight">
+          DESIGN. DEVELOP. DELIVER.
+        </h1>
+
+        <canvas id="canvas" class="pointer-events-none w-full h-full block"></canvas>
+      </div>
+    </div>
+
+    <div id="bg" class="h-auto py-20 md:py-0 md:h-[50vh] w-full text-center flex flex-col justify-center items-center px-4">
+      
+      <h2 id="bg-text" class="text-3xl md:text-[5vmax] whitespace-normal md:whitespace-nowrap tracking-tighter leading-none">
+        WHO ARE WE?
+      </h2>
+      
+      <p id="bg-para" class="text-lg md:text-[2vmax] py-4 md:py-[1%] max-w-lg md:max-w-none mx-auto">
+        A creative agency with solid expertise in design & web development.
+      </p>
+      
+      <button id="bg-button" class="mt-4 px-6 py-2 text-lg md:text-2xl rounded-3xl bg-pink-100 hover:bg-pink-200 transition-colors">
+        BOOK NOW
+      </button>
+
+    </div>
+  </div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+
+</html>
